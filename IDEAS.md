@@ -4,7 +4,7 @@ In order to confine the tracks position in detector plane, we can consider an im
 ###  **2) Tracks Validation need to be done**
 **a) Validation using Scintillator planes**
 
-In order to validate the tracks we have to prove that we are chosing correct points, for that we can make use of Top and Bottom Scintillator plane. Idea is that we should extend the track to Top Scintillator plane and to bottom Scintillator plane and try to find point of intersection and this geomtrical coordinates to the Scintillator number(lets say p) where it hit. Now using the object of our TriggeringPlane class we should try to find out which scintillator fires (let say q). Now if our track is correct then p should be equal to q ie. p=q. This validates the tracks as genuine tracks
+In order to validate the tracks we have to prove that we are chosing correct points, for that we can make use of Top and Bottom Scintillator plane. Idea is that we should extend the tracks to Top Scintillator plane and to bottom Scintillator plane and try to find point of intersection and map these geometrical coordinates to the Scintillator number(lets say p) where it hit. Now using the object of our TriggeringPlane class we should try to find out which scintillator fires (let say q). Now if our track is correct then p should be equal to q ie. p=q. This validates the tracks as genuine tracks
 
 **b) Validation using Third RPC.**
 
