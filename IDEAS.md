@@ -1,5 +1,5 @@
 ###  **1)Removal of Unnecassary points by using and imaginary box**
-In order to confine the tracks position in detector plane, we can consider an imaginary sheared box which will be created using top fired scintillator as top plane of box and bottom fired scintillator as bottom plane of box. Now in the detector plane we should consider only those hit point which lie inside this box, and can safely ignore others which lie outside this imaginary box. This will chop off the unnessasary point related to a track for a particular event. **(Thanks to Vatsal Teriya)**
+In order to confine the tracks position in detector plane, we can consider an imaginary sheared box which will be created using top fired scintillator as top plane of box and bottom fired scintillator as bottom plane of box. Now in the detector plane we should consider only those hit point which lie inside this box, and can safely ignore others which lie outside this imaginary box. This will chop off the unnessasary point related to a track for a particular event. **(Thanks to Vatsal Teraiya)**
 
 ###  **2) Tracks Validation need to be done**
 **a) Validation using Scintillator planes**
