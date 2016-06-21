@@ -1,7 +1,7 @@
 ###  **1)Removal of Unnecassary points by using and imaginary box**
 In order to confine the tracks position in detector plane, we can consider an imaginary sheared box which will be created using top fired scintillator as top plane of box and bottom fired scintillator as bottom plane of box. Now in the detector plane we should consider only those hit point which lie inside this box, and can safely ignore others which lie outside this imaginary box. This will chop off the unnessasary point related to a track for a particular event. (Thanks to Vatsal Teriya)
 
-### **2) Tracks Validation need to be done   **
+###  **2) Tracks Validation need to be done**
 a) Validation using Scintillator planes
 In order to validate the tracks we have to prove that we are chosing correct points, for that we can make use of Top and Bottom Scintillator plane. Idea is that we should extend the track to Top Scintillator plane and to bottom Scintillator plane and try to find point of intersection and this geomtrical coordinates to the Scintillator number(lets say p) where it hit. Now using the object of our TriggeringPlane class we should try to find out which scintillator fires (let say q). Now if our track is correct then p should be equal to q ie. p=q. This validates the tracks as genuine tracks
 
