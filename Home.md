@@ -16,7 +16,7 @@ Written completely in C++, and uses ROOT for data storage (in ROOT Tree format) 
 **git clone http://github.com/rsehgal/TrackingMod.git**
 
 2) Now compile the source code using following step  
-   (i) Create a directory "build" inside "TrackingMod" directory. In this directory we will compile the code
+   (i) Create a directory "build" inside "TrackingMod" directory. In this directory we will compile the code  
            mkdir build  
            cd build  
    (ii) Now run following cmake command  
