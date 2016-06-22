@@ -1,11 +1,11 @@
-###  **1) Removal of Unnecassary points by using an imaginary box**
+###  **1) Removal of Unnecassary points by using an imaginary box (NOT YET IMPLEMENTED)**
 In order to confine the tracks position in detector plane, we can consider an imaginary sheared box which will be created using top fired scintillator as top plane of box and bottom fired scintillator as bottom plane of box. Now in the detector plane we should consider only those hit point which lie inside this box, and can safely ignore others which lie outside this imaginary box. This will chop off the unnessasary point related to a track for a particular event. **(Thanks to Vatsal Teraiya)**
 
 ###  **2) Tracks Validation need to be done**
-**a) Validation using Scintillator planes**
+**a) Validation using Scintillator planes (NOT YET IMPLEMENTED)**
 
 In order to validate the tracks we have to prove that we are chosing correct points, for that we can make use of Top and Bottom Scintillator plane. Idea is that we should extend the tracks to Top Scintillator plane and to bottom Scintillator plane and try to find point of intersection and map these geometrical coordinates to the Scintillator number(lets say p) where it hit. Now using the object of our TriggeringPlane class we should try to find out which scintillator fires (let say q). Now if our track is correct then p should be equal to q ie. p=q. This validates the tracks as genuine tracks
 
-**b) Validation using Third RPC.**
+**b) Validation using Third RPC.(Waiting for Third detector)**
 
 Third RPC should be inserted between the existing two RPCs, and tracks should be generated only using first and last RPC as we are doing now. If the track is correct then it should pass through the illuminated pixel in third detector.
