@@ -4,12 +4,12 @@ The software is written to get the muon tracks using RPCs. For the time being it
 
 Written completely in C++, and uses ROOT for data storage (in ROOT Tree format) and Visualization
 
-**Prerequisite for compilation**
-1) gcc-4.8+
-2) ROOT 6.02+ 
-   (ROOT should be compiled with OPENGL support)
-3) cmake 3.4+
-4) git 2.8+
+**Prerequisite for compilation**  
+1) gcc-4.8+  
+2) ROOT 6.02+   
+   (ROOT should be compiled with OPENGL support)  
+3) cmake 3.4+  
+4) git 2.8+  
 
 ### **Installation Instruction**
 1) Download the source code from git repository using following command
