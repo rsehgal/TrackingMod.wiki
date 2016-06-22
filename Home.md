@@ -1,4 +1,4 @@
-### **Track Reconstruction using Resistive Plate Chambers**
+![](file:///home/rsehgal/tracks.jpg)### **Track Reconstruction using Resistive Plate Chambers**
 The software is written to get the muon tracks using RPCs. For the time being it is tested using Two Glass RPCs having two planes (X(Bottom) and Y(top)) in orthogonal direction. It is still in development stage.
 
 Written completely in C++, and uses ROOT for data storage (in ROOT Tree format) and Visualization
