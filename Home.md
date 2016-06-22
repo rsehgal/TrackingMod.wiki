@@ -12,7 +12,8 @@ Written completely in C++, and uses ROOT for data storage (in ROOT Tree format) 
 
 ### **Installation Instruction**
 1) Download the source code from git repository using following command
-**   git clone http://github.com/rsehgal/TrackingMod.git**
+
+**git clone http://github.com/rsehgal/TrackingMod.git**
 
 2) Now compile the source code using following step
    (i) Create a directory "build" inside "TrackingMod" directory. In this directory we will compile the code
