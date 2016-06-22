@@ -17,12 +17,12 @@ Written completely in C++, and uses ROOT for data storage (in ROOT Tree format) 
 
 2) Now compile the source code using following step  
    (i) Create a directory "build" inside "TrackingMod" directory. In this directory we will compile the code
-         mkdir build  
-         cd build  
+           mkdir build  
+           cd build  
    (ii) Now run following cmake command  
-         cmake -DROOT=ON -DVISUALIZATION=ON -DEVE=ON -DEFF_AND=ON -DEFF_SETUP_AND=ON ..  
+           cmake -DROOT=ON -DVISUALIZATION=ON -DEVE=ON -DEFF_AND=ON -DEFF_SETUP_AND=ON ..  
    (iii) Now do make  
-         make -j4  
+           make -j4  
  
 If everything goes well then it will create many executable in the build directory. 
 
