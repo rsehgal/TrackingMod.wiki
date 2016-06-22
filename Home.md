@@ -1,5 +1,5 @@
 ### **Track Reconstruction using Resistive Plate Chambers**
-[[https://github.com/rsehgal/TrackingMod/blob/master/tracks2.jpg]]  
+[[https://github.com/rsehgal/TrackingMod/blob/master/tracks.jpg]]  
   
 The software is written to get the muon tracks using RPCs. For the time being it is tested using Two Glass RPCs having two planes (X(Bottom) and Y(top)) in orthogonal direction. It is still in development stage.
 
