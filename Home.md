@@ -15,7 +15,7 @@ Written completely in C++, and uses ROOT for data storage (in ROOT Tree format) 
 
 **git clone http://github.com/rsehgal/TrackingMod.git**
 
-2) Now compile the source code using following step 
+2) Now compile the source code using following step  
    (i) Create a directory "build" inside "TrackingMod" directory. In this directory we will compile the code
          mkdir build  
          cd build  
@@ -27,7 +27,7 @@ Written completely in C++, and uses ROOT for data storage (in ROOT Tree format) 
 If everything goes well then it will create many executable in the build directory. 
 
 Now lets say i want to calculate efficiency using particular Root file then run following 
-.**/JustEfficiency <ROOT file number>**  
+.**/JustEfficiency ROOT_file_number>**  
 [NOTE: Please specify only the file number for e.g for file 1234.root you have to specify 1234 only]  
 
 Similarly there are other useful programs, Please try them and if you have any doubts then feel free to
