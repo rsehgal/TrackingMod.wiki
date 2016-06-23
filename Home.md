@@ -31,6 +31,7 @@ If everything goes well then it will create many executable in the build directo
 Now lets say i want to calculate efficiency using particular Root file then run following 
 .**/JustEfficiency ROOT_file_number**  
 [NOTE: Please specify only the file number for e.g for file 1234.root you have to specify 1234 only]  
+Similarly there are other useful programs, Please try them  
 
 ### **FOR DEVELOPERS**
 After cloning the repository, please create your own feature branch using following command  
@@ -38,10 +39,11 @@ After cloning the repository, please create your own feature branch using follow
 You are supposed to work in your branch only and push the code to the repository in your branch.  
 If you think that the feature is ready to be merge in master then create the merge request.
 
-Similarly there are other useful programs, Please try them and if you have any doubts then feel free to
-send me a mail on **"sc.ramansehgal@gmail.com"**
+In case of any doubts feel free to seend me a mail on  
+ **"sc.ramansehgal@gmail.com"**
 
 
-
+   
+  
 Happy Codinggg..............
 
