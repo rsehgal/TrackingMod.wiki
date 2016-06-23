@@ -35,8 +35,8 @@ Now lets say i want to calculate efficiency using particular Root file then run 
 ### **FOR DEVELOPERS**
 After cloning the repository, please create your own feature branch using following command  
 **git checkout -b feature_branch_name**  
-You are supposed to work in your branch only and the code when a feature is ready.  
-If the feature is ready to be merge in master then create the merge request.
+You are supposed to work in your branch only and push the code to the repository in your branch.  
+If you think that the feature is ready to be merge in master then create the merge request.
 
 Similarly there are other useful programs, Please try them and if you have any doubts then feel free to
 send me a mail on **"sc.ramansehgal@gmail.com"**
