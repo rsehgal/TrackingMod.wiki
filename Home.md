@@ -22,7 +22,8 @@ Written completely in C++, and uses ROOT for data storage (in ROOT Tree format) 
            **mkdir build**  
            **cd build**  
    (ii) Now run following cmake command  
-           **cmake ..**   
+           **cmake ..**  
+        (for the time being all the required flags are already enabled in Cmake) 
    (iii) Now do make  
            **make -j4**  
  
