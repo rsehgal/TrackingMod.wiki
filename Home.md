@@ -39,7 +39,7 @@ After cloning the repository, please create your own feature branch using follow
 You are supposed to work in your branch only and push the code to the repository in your branch.  
 If you think that the feature is ready to be merge in master then create the merge request.
 
-In case of any doubts feel free to seend me a mail on  
+In case of any doubts feel free to send me a mail on  
  **"sc.ramansehgal@gmail.com"**
 
 
