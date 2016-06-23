@@ -12,7 +12,7 @@ Written completely in C++, and uses ROOT for data storage (in ROOT Tree format) 
 3) cmake 3.4+  
 4) git 2.8+  
 
-### **Installation Instruction**
+### **Compilation Instruction**
 1) Download the source code from git repository using following command
 
 **git clone http://github.com/rsehgal/TrackingMod.git**
