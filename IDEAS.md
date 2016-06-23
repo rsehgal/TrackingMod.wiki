@@ -8,4 +8,7 @@ In order to validate the tracks we have to prove that we are chosing correct poi
 
 **b) Validation using Third RPC.(Waiting for Third detector)**
 
-Third RPC should be inserted between the existing two RPCs, and tracks should be generated only using first and last RPC as we are doing now. If the track is correct then it should pass through the illuminated pixel in third detector.
+Third RPC should be inserted between the existing two RPCs, and tracks should be generated only using first and last RPC as we are doing now. If the track is correct then it should pass through the illuminated pixel in third detector.  
+
+### **3) Correct Cluster Size calculation**  
+Currently we are just checking how many total strips are firing in the detector and considering that as cluster size, but in reality cluster size calculation should count only the consecutive fired strips, but in this case there are chances of getting many cluster for an event. So we need of plot of event number v/s number of clusters, and then unnecessary clusters needs to be removed using some intelligent algorithm, so that finally we will get only one genuine cluster and then we can take the centroid of this cluster as our coordinate for track reconstruction.
