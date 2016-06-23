@@ -33,7 +33,7 @@ Now lets say i want to calculate efficiency using particular Root file then run 
 [NOTE: Please specify only the file number for e.g for file 1234.root you have to specify 1234 only]  
 
 ### **FOR DEVELOPERS**
-After cloning the repository, please create your own feature branch using following command
+After cloning the repository, please create your own feature branch using following command  
 **git checkout -b feature_branch_name**  
 You are supposed to work in your branch only and the code when a feature is ready.  
 If the feature is ready to be merge in master then create the merge request.
