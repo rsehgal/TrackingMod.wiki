@@ -22,7 +22,7 @@ Written completely in C++, and uses ROOT for data storage (in ROOT Tree format) 
            **mkdir build**  
            **cd build**  
    (ii) Now run following cmake command  
-           **cmake -DROOT=ON -DVISUALIZATION=ON -DEVE=ON -DEFF_AND=ON -DEFF_SETUP_AND=ON ..**   
+           **cmake ..**   
    (iii) Now do make  
            **make -j4**  
  
