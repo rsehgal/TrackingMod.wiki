@@ -5,4 +5,7 @@
    Currently we are only checking ZEROth element of multihit vector and because of that we may miss some events, 
    the bug is discovered by **IndroNeil, Gargi and Vishal**, when they are checking the event detected by Top and 
    Bottom Scintillator plane, which in in principle should detect all the events, otherwise that trigger event will 
-   not be generated.
+   not be generated.  
+
+### 3) Modification in visualization scheme
+The current visualization scheme (when updated event by event), illuminate only pixel because it needs both X and Y plane should be fired, So it will allow us to illuminate the fired Scintillator because it contains only one plane, and also the length, and breadth of illuminated pixel is HARDCODED corresponds to detector strip, but in principle this should be set based on strip length and breadth. This hardcoding should be removed and those dimensions should be calculated programmatically
