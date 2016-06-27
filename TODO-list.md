@@ -1,5 +1,5 @@
 ### 1) Settting ScintillatorPlane names (currently its not set)  
- When RPCs are created ScintillatorPlanes names are not set, which in principle should be set based on the detector name and plane number for detector. For Eg. if DetectorName is MT-1, then its planeNames should be set to MT-1-Plane-0 and MT-1-Plane-1.  
+ When RPCs are created, the ScintillatorPlanes names are not set, which in principle should be set based on the detector name and plane number for detector. For Eg. if DetectorName is MT-1, then its planeNames should be set to MT-1-Plane-0 and MT-1-Plane-1.  
 
 ### 2) Using Multihit information  to check the detected event by both Scintillators and RPC **(HIGH PRIORITY)**  
    Currently we are only checking ZEROth element of multihit vector and because of that we may miss some events, 
