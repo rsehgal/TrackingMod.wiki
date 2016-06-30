@@ -2,10 +2,11 @@
  When RPCs are created, the ScintillatorPlanes names are not set, which in principle should be set based on the detector name and plane number for detector. For Eg. if DetectorName is MT-1, then its planeNames should be set to MT-1-Plane-0 and MT-1-Plane-1.  
 
 ### 2) Using Multihit information  to check the detected event by both Scintillators and RPC **(DONE)**  
-   Currently we are only checking ZEROth element of multihit vector and because of that we may miss some events, 
+   Previously we were only checking ZEROth element of multihit vector and because of that we may miss some events, 
    the bug is discovered by **Indroneil, Gargi and Vishal**, when they are checking the event detected by Top and 
    Bottom Scintillator plane, which in in principle should detect all the events, otherwise that trigger event will 
    not be generated.  
+       This is fixed now and also tested by checking that scintillator plane should detect all the triggered events.  
 
 ### 3) Modification in visualization scheme
 The current visualization scheme (when updated event by event), illuminate only pixel because it needs both X and Y plane should be fired, So it will NOT allow us to illuminate the fired Scintillator because it contains only one plane, and also the length, and breadth of illuminated pixel is HARDCODED corresponds to detector strip, but in principle this should be set based on strip length and breadth. This hardcoding should be removed and those dimensions should be calculated programmatically
