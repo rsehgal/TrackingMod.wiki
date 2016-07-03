@@ -19,7 +19,7 @@ Third RPC should be inserted between the existing two RPCs, and tracks should be
 
 ### **4) Potential way to calibrate and find errors in physical alignment of detectors through software. (NOT YET IMPLEMENTED)**  
 **(Suggestion by Indroneil Kanungo, Vishal Singh, Gargi Kekre)**  
-(i) The z-coordinate of each detector is known with satisfactory precision. However, the detector planes might not be aligned with respect to the other axes. There's 3 possible independent types of errors in alignment, the x and y components of the centre of the detector with respect to the standard coordinate system, and the angle by which it's rotated about that centre. 
+(i) The z-coordinate of each detector is known with satisfactory precision. However, the detector planes might not be aligned with respect to each other. There's 3 possible independent types of errors in alignment, the x and y components of the centre of the detector with respect to the standard coordinate system, and the angle by which it's rotated about that centre. 
 
 (ii) If the appropriate transformation is applied to obtain the exact x,y coordinate of a fired pixel, then it should theoretically increase the number of validated tracks using with another detector of a plane of scintillators.
 
