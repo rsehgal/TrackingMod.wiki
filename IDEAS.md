@@ -27,3 +27,6 @@ Third RPC should be inserted between the existing two RPCs, and tracks should be
 
 ### **5) Defining a global reference axis**  
 Since all the objects in our setup are not properly aligned w.r.t local origin (the centre of Hodoscope), so there is a need to define global coordinate axes, and then we place all the component w.r.t this global axes. By doing this we can create the same (misaligned) setup in the software, but then all the intersection calculation and mapping from Strip number to Coordinates and vice-versa must be done with respect to global coordinate axes. By doing this we should get more validated tracks.
+
+**### 6) Muon Disappearance Algorithm**  
+http://iopscience.iop.org/article/10.1088/1748-0221/10/05/T05006/pdf
