@@ -8,4 +8,8 @@ http://geant4.slac.stanford.edu/SLACTutorial14/Physics1.pdf
 http://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/PhysicsReferenceManual/fo/PhysicsReferenceManual.pdf  
 
 Tutorials  
-https://www-zeuthen.desy.de/geant4/g4course2011/day1/overview.html
+https://www-zeuthen.desy.de/geant4/g4course2011/day1/overview.html  
+
+LectureNotes  
+http://www.ge.infn.it/geant4/events/nss2003/geant4course.html  
+
