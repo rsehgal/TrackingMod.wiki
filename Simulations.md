@@ -16,4 +16,7 @@ http://www.ge.infn.it/geant4/events/nss2003/geant4course.html
 Tutorial for EM Physics  
 http://geant4.slac.stanford.edu/JLAB2012/EM_Physics.pdf  
 
+Contains nice table for various Processes and their UserInterface  
+http://geant4.web.cern.ch/geant4/collaboration/working_groups/electromagnetic/
+
 
