@@ -10,7 +10,13 @@ Create particles using the category to which it belongs, so Geant has categorize
 6) G4ShortLivedConstructor
 
 Now to see which particle belongs to which category one should refer to following wiki link:  
-https://en.wikipedia.org/wiki/List_of_particles
+https://en.wikipedia.org/wiki/List_of_particles  
+
+Once you are able to create the particle and able to run the program then at the IDLE prompt you can fetch a lot of useful information about your program environment like:  
+1) /process/list : this command gives you the names of all registered process in your code  
+2) /particle/list : this give you the names of all registered particles in your code.
+
+
 
 Below are some of the useful links  
 http://www-geant4.kek.jp/g4users/g4tut07/docs/SensitiveDetector.pdf  
