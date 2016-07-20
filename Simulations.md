@@ -1,4 +1,16 @@
-We need Geant4 simulations 
+We need Geant4 simulations  
+
+List of Particles one should know before running Geant, because one has to create particles and geant has provided many way to create particles, out of that one is as follows:  
+Create particles using the category to which it belongs, so Geant has categorized the particles in following categories  
+1) G4BosonConstructor  
+2) G4LeptonConstructor  
+3) G4MesonConstructor  
+4) G4BarionConstructor  
+5) G4IonConstructor  
+6) G4ShortLivedConstructor
+
+Now to see which particle belongs to which category one should refer to following wiki link:  
+https://en.wikipedia.org/wiki/List_of_particles
 
 Below are some of the useful links  
 http://www-geant4.kek.jp/g4users/g4tut07/docs/SensitiveDetector.pdf  
