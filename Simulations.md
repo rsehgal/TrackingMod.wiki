@@ -15,8 +15,8 @@ https://en.wikipedia.org/wiki/List_of_particles
 Once you are able to create the particle and able to run the program then at the IDLE prompt you can fetch a lot of useful information about your program environment like:  
 1) /process/list : this command gives you the names of all registered process in your code  
 2) /particle/list : this give you the names of all registered particles in your code.  
-3) /process/inactivate : this can be used to DEactivate some process, which we don't need in the simulation
-4) /process/activate : this can be used to activate it back.
+3) /process/inactivate : this can be used to DEactivate some process, which we don't need in the simulation.  
+4) /process/activate : this can be used to activate it back.  
 
 
 
