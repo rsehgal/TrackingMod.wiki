@@ -47,6 +47,7 @@ http://geant4.in2p3.fr/2007/prog/GiovanniSantin/GSantin_Geant4_Paris07_Materials
 
 Not sure but may be useful  
 http://www.physics.rutgers.edu/ugrad/389/muon/muonphysics.pdf  
+
 Retrieving information from Geant4  
 https://www.ge.infn.it/geant4/training/ornl_2008/retrievinginformationfromkernel.pdf
 
