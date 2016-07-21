@@ -43,6 +43,9 @@ Information about various physics processes
 https://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/ForApplicationDeveloper/html/ch05s02.html  
 
 Good link for specifying materials in Geant4  
-http://geant4.in2p3.fr/2007/prog/GiovanniSantin/GSantin_Geant4_Paris07_Materials_v08.pdf
+http://geant4.in2p3.fr/2007/prog/GiovanniSantin/GSantin_Geant4_Paris07_Materials_v08.pdf  
+
+Not sure but may be useful  
+http://www.physics.rutgers.edu/ugrad/389/muon/muonphysics.pdf
 
 
