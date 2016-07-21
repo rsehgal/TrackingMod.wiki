@@ -40,6 +40,9 @@ Contains nice table for various Processes and their UserInterface
 http://geant4.web.cern.ch/geant4/collaboration/working_groups/electromagnetic/  
 
 Information about various physics processes  
-https://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/ForApplicationDeveloper/html/ch05s02.html
+https://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/ForApplicationDeveloper/html/ch05s02.html  
+
+Good link for specifying materials in Geant4  
+http://geant4.in2p3.fr/2007/prog/GiovanniSantin/GSantin_Geant4_Paris07_Materials_v08.pdf
 
 
