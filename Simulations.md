@@ -49,7 +49,9 @@ Not sure but may be useful
 http://www.physics.rutgers.edu/ugrad/389/muon/muonphysics.pdf  
 
 Retrieving information from Geant4  
-https://www.ge.infn.it/geant4/training/ornl_2008/retrievinginformationfromkernel.pdf
+https://www.ge.infn.it/geant4/training/ornl_2008/retrievinginformationfromkernel.pdf  
+
+https://agenda.infn.it/getFile.py/access?sessionId=14&resId=0&materialId=0&confId=7805
 
 
 
