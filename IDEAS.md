@@ -31,5 +31,5 @@ Since all the objects in our setup are not properly aligned w.r.t local origin (
 ### **6) Muon Disappearance Algorithm**
 http://iopscience.iop.org/article/10.1088/1748-0221/10/05/T05006/pdf  
 
-7) Using the dead area of detector to image detector itself.  
+**7) Imaging the the dead area of detector**    
 The detector contains some dead area (space between strips and spacers), it will be great if we are able to image this dead area itself, because if we are able to do that, then we will get more appropriate hit location.
