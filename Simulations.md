@@ -12,6 +12,10 @@ Create particles using the category to which it belongs, so Geant has categorize
 Now to see which particle belongs to which category one should refer to following wiki link:  
 https://en.wikipedia.org/wiki/List_of_particles  
 
+Inorder to create targets and detectors, one has to specify their material, which can be easily specified by using Geant_NIST database. Material using  NIST database for geant can be found at following link:  
+http://geant4.web.cern.ch/geant4/workAreaUserDocKA/Backup/Docbook_UsersGuides_beta/ForApplicationDeveloper/html/apas08.html  
+
+
 Once you are able to create the particle and able to run the program then at the IDLE prompt you can fetch a lot of useful information about your program environment like:  
 1) /process/list : this command gives you the names of all registered process in your code  
 2) /particle/list : this give you the names of all registered particles in your code.  
