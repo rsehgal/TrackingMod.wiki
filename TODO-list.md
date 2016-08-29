@@ -9,4 +9,7 @@
        This is fixed now and also tested by checking that scintillator plane should detect all the triggered events.  
 
 ### 3) Modification in visualization scheme
-The current visualization scheme (when updated event by event), illuminate only pixel because it needs both X and Y plane should be fired, So it will NOT allow us to illuminate the fired Scintillator because it contains only one plane, and also the length, and breadth of illuminated pixel is HARDCODED corresponds to detector strip, but in principle this should be set based on strip length and breadth. This hardcoding should be removed and those dimensions should be calculated programmatically
+The current visualization scheme (when updated event by event), illuminate only pixel because it needs both X and Y plane should be fired, So it will NOT allow us to illuminate the fired Scintillator because it contains only one plane, and also the length, and breadth of illuminated pixel is HARDCODED corresponds to detector strip, but in principle this should be set based on strip length and breadth. This hardcoding should be removed and those dimensions should be calculated programmatically  
+
+**### 4) Voxelization (for scattering angle)  (TOP PRIORITY)**  
+There is a need to voxelize the total volume () , to store the mean of scattering angle that each voxel(corresponding to POCA point) has received. And then each voxel should be filled with the color corresponding to mean scattering angle stored in that voxel. This voxelization needs to be done in the code itself because TH3F is not having this functionality.
