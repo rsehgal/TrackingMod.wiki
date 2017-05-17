@@ -13,6 +13,7 @@ Third RPC should be inserted between the existing two RPCs, and tracks should be
 ### **3) Correct Cluster Size calculation(NOT YET IMPLEMENTED)**  
 (i) Currently we are just checking how many total strips are firing in the detector and considering that as cluster size. In reality cluster size calculation should count only the consecutive fired strips (pixels), in that case there are chances of getting multiple cluster (may be due to noise or crosstalk) for an event. So we need of plot of event number v/s number of clusters. The unnecessary clusters then needs to be removed using some intelligent algorithm, so that finally we will get only one genuine cluster and then we can take the centroid of this cluster as our coordinate for track reconstruction.  
 
+**[DONE]**
 (ii) There should be a provision to set different cluster size for different types of detectors.
       So Properties class should have a static data member "fClusterSize" and two static functions   
       SetClusterSize(int)  and GetClusterSize()  
