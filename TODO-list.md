@@ -17,4 +17,7 @@ The current visualization scheme (when updated event by event), illuminate only 
 There is a need to voxelize the total volume () , to store the mean of scattering angle that each voxel(corresponding to POCA point) has received. And then each voxel should be filled with the color corresponding to mean scattering angle stored in that voxel. This voxelization needs to be done in the code itself because TH3F is not having this functionality.  
 
 ### 5) Some Algorithm to differentiate between different thickness material that gives same scattering angle distribution. **[NOT YET IMPLEMENTED]**    
-**{IDEA}** Can be done by Performing a scan of object and inverted object, then calculated the extent of box that contains these the POCA of these orientation, the length of box in Z direction will be different for different object of different thickness even if they gave same scattering angle distribution.
+**{IDEA}** Can be done by Performing a scan of object and inverted object, then calculated the extent of box that contains these the POCA of these orientation, the length of box in Z direction will be different for different object of different thickness even if they gave same scattering angle distribution.  
+
+### 6) Provision to move the target between Detector planes in Z direction    
+Currently we are able to reconstruct mainly the top surface. With the provision of movement we will be able to reconstruct the sides, and can get more clear somewhat (NOT fully) complete image of object.
