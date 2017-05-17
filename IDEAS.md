@@ -37,4 +37,4 @@ The detector contains some dead area (space between strips and spacers), it will
 
 ### **8) (A big question) Can we use Unscattered muon ??** 
 
-**9) Apart from POCA, may be we can try to use Distance of Closest Approach (DOCA), this may particularly be useful for identification of width of object in Z direction  **
+**9) Apart from POCA, may be we can try to use Distance of Closest Approach (DOCA), this may particularly be useful for identification of width of object in Z direction**
