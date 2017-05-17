@@ -14,4 +14,6 @@ The current visualization scheme (when updated event by event), illuminate only 
 **### 4) Voxelization (for scattering angle)  (TOP PRIORITY)**  
  **[DONE UPTO SOME EXTENT in VOXELATOR class]**  
 
-There is a need to voxelize the total volume () , to store the mean of scattering angle that each voxel(corresponding to POCA point) has received. And then each voxel should be filled with the color corresponding to mean scattering angle stored in that voxel. This voxelization needs to be done in the code itself because TH3F is not having this functionality.
+There is a need to voxelize the total volume () , to store the mean of scattering angle that each voxel(corresponding to POCA point) has received. And then each voxel should be filled with the color corresponding to mean scattering angle stored in that voxel. This voxelization needs to be done in the code itself because TH3F is not having this functionality.  
+
+### 5) Some Algorithm to different different thickness material that gives same scattering angle distribution.
