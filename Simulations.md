@@ -62,4 +62,6 @@ https://agenda.infn.it/getFile.py/access?sessionId=14&resId=0&materialId=0&confI
 Nice Geant4 link  
 http://geant4.in2p3.fr/2005/Workshop/ShortCourse/session1/M.Asai.pdf
 
+Nice Geant4 Tips  
+http://geant4.slac.stanford.edu/Tips/
 
