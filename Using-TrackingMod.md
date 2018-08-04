@@ -26,7 +26,12 @@
    (c) **ActualHitAndPixelCenter.txt** : In addition to hit points as mentioned in above file, it also contains 
                                          the center point of Pixel where the muon has pass through. So it has 6 
                                          columns, first 3 columns corresponds to X, Y and Z of exact hit point 
-                                         and last three columns corresponds to X, Y and Z of center of Pixel
+                                         and last three columns corresponds to X, Y and Z of center of Pixel.  
+   (e) **ActualAndFittedHits.txt** : In addition to hit points as mentioned in Hits.txt, it also contains 
+                                         the fitted hit point. So it also has 6  columns, first 3 columns 
+                                         corresponds to X, Y and Z of exact hit point 
+                                         and last three columns corresponds to X, Y and Z of point of intersection of fitted line with detector planes. But this needs to be crossed checked by doing the same stuff using the data from **ActualHitAndPixelCenter.txt**  
+
 
 
 ***
