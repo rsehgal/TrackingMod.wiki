@@ -1,0 +1,8 @@
+## Step to compile the code
+
+1) Unzip the code. It will create a directory TrackingMod
+2) Go inside TrackingMod, and create a build directory.
+3) Go inside build directory and run following cmake command
+`   cmake ../ -DGEANT4=ON -DEVE=ON -DSTORE=ON -DUSE_RND=ON `
+4) Once the above command succeed without error then run following command to compile
+   make -j4
