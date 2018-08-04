@@ -7,4 +7,8 @@
 4) Once the above command succeed without error then run following command to compile
    ` make -j4 mainNew ProcessDataFile Reconstruct`  
 5) To run the simulation, run mainNew executable by providing macro file as command line argument    
-   `./mainNew testNew.mac`
+   `./mainNew testNew.mac`  
+
+
+
+> **   [NOTE : DO NOT EDIT testNew.mac and cmd.file manually]**
