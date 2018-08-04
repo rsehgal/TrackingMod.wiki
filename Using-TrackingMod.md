@@ -19,7 +19,7 @@
    `./mainNew testNew.mac`  
    (by using **testNew.mac** Geant4 will do the simulation using uniform random distribution for muon direction
     and will fire **monoenergetic muons of 1 Gev**. This value can be change by editing the **testNew.mac** file)  
-7) To use the actual muon 
+7) To use the real cosmic muon energy and angular distribution, one needs to use either **CRY** or **CORSIKA** library
    
 
 
