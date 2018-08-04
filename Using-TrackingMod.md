@@ -8,7 +8,7 @@
    ` make -j4 mainNew ProcessDataFile Reconstruct`  
 5) Configuration file :  the default configuration file name is **testMapping.txt** ,
    whatever modification you wanted to do, needs to be done here only.  
-**   You can control following things from here  **
+**   You can control following things from here  **  
    (a) Gun Position in Z direction : Specify position in millimeters (mm) only  
    (b) Number of Events (should be less than 1e7)  
    (c) Details of Top and Bottom Scintillator Planes used for triggering by taking the two fold coincidence.  
