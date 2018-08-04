@@ -17,7 +17,7 @@
               structure.]  
 6) To run the simulation, run **mainNew** executable by providing macro file as command line argument    
    `./mainNew testNew.mac`  
-   (by using testNew.mac Geant4 will do the simulation using uniform random distribution for muon direction)
+   (by using **testNew.mac** Geant4 will do the simulation using uniform random distribution for muon direction)
    
 
 
