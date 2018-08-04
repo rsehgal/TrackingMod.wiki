@@ -35,8 +35,8 @@
 the first columns are X, Y and Z of **PoCA**, and the fourth columns represent the **scattering** for the particular event  
    **(f) PocaFromFittedHit.txt** : Its same as above file, but the PoCA is calculated using the fitted hit points. So the effect of fitting and exact hits may be clearly seen by plotting the point from _**PocaFromExactHit.txt**_ and _**PocaFromFittedHit.txt**_ in some 3D plotting using.(see point number 8 below)   
 
-8) Visualization : The visualization can done by using the **Reconstruct** executable and specifying the file that one want to visualize.  
-`./Reconstruct PocaFromExactHit.txt`
+**8) Visualization** : The visualization can be done by using the **PlotPoca.sh** script and specifying the file that one want to visualize. Example as below  
+`. PlotPoca.sh PocaFromExactHit.txt`
 
 
 
