@@ -19,6 +19,9 @@
    `./mainNew testNew.mac`  
    (by using **testNew.mac** Geant4 will do the simulation using uniform random distribution for muon direction
     and will fire **monoenergetic muons of 1 Gev**. This value can be change by editing the **testNew.mac** file)  
+7) Output : The Simulation code will produce various type of ouput file as below
+   (a) DataFile : 1234.root , this file corresponds to actual data file produced by experiment
+   (b) Hits.txt : This file contains the exact hit points from simulations, and each row corresponds to 3D hit point in each detector plane
 
 ***
 
