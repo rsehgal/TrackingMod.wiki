@@ -20,20 +20,20 @@
    (by using **testNew.mac** Geant4 will do the simulation using uniform random distribution for muon direction
     and will fire **monoenergetic muons of 1 Gev**. This value can be change by editing the **testNew.mac** file)  
 7) Output : The Simulation code will produce various type of ouput file as below  
-   (a) **DataFile : 1234.root** , this file corresponds to actual data file produced by experiment.  
-   (b) **Hits.txt** : This file contains the exact hit points from simulations, and each row is having 3 columns 
+   **(a) DataFile : 1234.root** , this file corresponds to actual data file produced by experiment.  
+   **(b) Hits.txt** : This file contains the exact hit points from simulations, and each row is having 3 columns 
                   corresponds to X, Y and Z of 3D hit point in each detector plane  
-   (c) **ActualHitAndPixelCenter.txt** : In addition to hit points as mentioned in above file, it also contains 
+   **(c) ActualHitAndPixelCenter.txt** : In addition to hit points as mentioned in above file, it also contains 
                                          the center point of Pixel where the muon has pass through. So it has 6 
                                          columns, first 3 columns corresponds to X, Y and Z of exact hit point 
                                          and last three columns corresponds to X, Y and Z of center of Pixel.  
-   (d) **ActualAndFittedHits.txt** : In addition to hit points as mentioned in Hits.txt, it also contains 
+   **(d) ActualAndFittedHits.txt** : In addition to hit points as mentioned in Hits.txt, it also contains 
                                          the fitted hit point. So it also has 6  columns, first 3 columns 
                                          corresponds to X, Y and Z of exact hit point 
                                          and last three columns corresponds to X, Y and Z of point of intersection of fitted line with detector planes. But this needs to be crossed checked by doing the same stuff using the data from **ActualHitAndPixelCenter.txt**  
-   (e) **PocaFromExactHit.txt** : This file basically contain the **Point of Closest approach (PoCA)** calculated using incoming and outgoing tracks, and will give first level of reconstruction. This contains four columns,
+   **(e) PocaFromExactHit.txt** : This file basically contain the **Point of Closest approach (PoCA)** calculated using incoming and outgoing tracks, and will give first level of reconstruction. This contains four columns,
 the first columns are X, Y and Z of **PoCA**, and the fourth columns represent the **scattering** for the particular event  
-   (f) **PocaFromFittedHit.txt** : Its same as above file, but the PoCA is calculated using the fitted hit points. So the effect of fitting and exact hits may be clearly seen by plotting the point from _**PocaFromExactHit.txt**_ and _**PocaFromFittedHit.txt**_ in some 3D plotting using.(see point number 8 below)   
+   **(f) PocaFromFittedHit.txt** : Its same as above file, but the PoCA is calculated using the fitted hit points. So the effect of fitting and exact hits may be clearly seen by plotting the point from _**PocaFromExactHit.txt**_ and _**PocaFromFittedHit.txt**_ in some 3D plotting using.(see point number 8 below)   
 
 8) Visualization : The visualization can done by using the **Reconstruct** executable and specifying the file that one want to visualize.  
 `./Reconstruct PocaFromExactHit.txt`
