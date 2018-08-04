@@ -11,4 +11,4 @@
 
 
 
-> **   [NOTE : DO NOT EDIT testNew.mac and cmd.file manually]**
+>   [NOTE : DO NOT EDIT testNew.mac and cmd.file manually]
