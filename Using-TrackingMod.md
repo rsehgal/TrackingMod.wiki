@@ -27,15 +27,16 @@
                                          the center point of Pixel where the muon has pass through. So it has 6 
                                          columns, first 3 columns corresponds to X, Y and Z of exact hit point 
                                          and last three columns corresponds to X, Y and Z of center of Pixel.  
-   (e) **ActualAndFittedHits.txt** : In addition to hit points as mentioned in Hits.txt, it also contains 
+   (d) **ActualAndFittedHits.txt** : In addition to hit points as mentioned in Hits.txt, it also contains 
                                          the fitted hit point. So it also has 6  columns, first 3 columns 
                                          corresponds to X, Y and Z of exact hit point 
                                          and last three columns corresponds to X, Y and Z of point of intersection of fitted line with detector planes. But this needs to be crossed checked by doing the same stuff using the data from **ActualHitAndPixelCenter.txt**  
-   (f) **PocaFromExactHit.txt** : This file basically contain the **Point of Closest approach (PoCA)** calculated using incoming and outgoing tracks, and will give first level of reconstruction. This contains four columns,
+   (e) **PocaFromExactHit.txt** : This file basically contain the **Point of Closest approach (PoCA)** calculated using incoming and outgoing tracks, and will give first level of reconstruction. This contains four columns,
 the first columns are X, Y and Z of **PoCA**, and the fourth columns represent the **scattering** for the particular event  
-   (g) **PocaFromFittedHit.txt** : Its same as above file, but the PoCA is calculated using the fitted hit points. So the effect of fitting and exact hits may be clearly seen by plotting the point from _**PocaFromExactHit.txt**_ and _**PocaFromFittedHit.txt**_ in some 3D plotting using.  
+   (f) **PocaFromFittedHit.txt** : Its same as above file, but the PoCA is calculated using the fitted hit points. So the effect of fitting and exact hits may be clearly seen by plotting the point from _**PocaFromExactHit.txt**_ and _**PocaFromFittedHit.txt**_ in some 3D plotting using.(see point number 8 below)   
 
-
+8) Visualization : The visualization can done by using the **Reconstruct** executable and specifying the file that one want to visualize.  
+`./Reconstruct PocaFromExactHit.txt`
 
 
 
