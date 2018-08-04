@@ -33,6 +33,8 @@
                                          and last three columns corresponds to X, Y and Z of point of intersection of fitted line with detector planes. But this needs to be crossed checked by doing the same stuff using the data from **ActualHitAndPixelCenter.txt**  
    (f) **PocaFromExactHit.txt** : This file basically contain the **Point of Closest approach (PoCA)** calculated using incoming and outgoing tracks, and will give first level of reconstruction. This contains four columns,
 the first columns are X, Y and Z of **PoCA**, and the fourth columns represent the **scattering** for the particular event  
+   (g) **PocaFromFittedHit.txt** : Its same as above file, but the PoCA is calculated using the fitted hit points. So the effect of fitting and exact hits can be clearly visible by plotting the point from *PocaFromExactHit.txt** and **PocaFromFittedHit.txt** in some 3D plotting using.  
+
 
 
 
