@@ -22,7 +22,7 @@
 7) Output : The Simulation code will produce various type of ouput file as below  
    (a) DataFile : 1234.root , this file corresponds to actual data file produced by experiment.  
    (b) Hits.txt : This file contains the exact hit points from simulations, and each row is having 3 columns 
-       corresponds to X, Y and Z of 3D hit point in each detector plane  
+                  corresponds to X, Y and Z of 3D hit point in each detector plane  
    (c) ActualHitAndPixelCenter.txt : 
 
 
