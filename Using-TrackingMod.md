@@ -2,10 +2,16 @@
 
 1) Unzip the code. It will create a directory **TrackingMod**
 2) Go inside **TrackingMod**, and create a **build** directory inside **TrackingMod**.
-3) Go inside **build** directory and run following **cmake** command  
+3) Go inside **build** directory and run following **cmake** command to build the code using uniform random distribution.    
 `   cmake ../ -DGEANT4=ON -DEVE=ON -DSTORE=ON -DUSE_RND=ON `
+  
+  OR to use CRY ported with code use the following command
+`   cmake ../ -DGEANT4=ON -DEVE=ON -DSTORE=ON -DCRY=ON`
+
+  OR if you had already installed CRY then use following commnad
+`   cmake ../ -DGEANT4=ON -DEVE=ON -DSTORE=ON -DCRY=ON -DCRY_BUILT_IN=OFF`
 4) Once the above command succeed without error then run following command to compile
-   ` make -j4 mainNew ProcessDataFile Reconstruct`  
+   ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats `  
 5) Configuration file :  the default configuration file name is **testMapping.txt** ,
    whatever modification you wanted to do, needs to be done here only.  
    **You can control following things from here**   
