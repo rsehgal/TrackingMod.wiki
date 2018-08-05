@@ -55,8 +55,7 @@ This command will plot the full geometry setup along with the calculated PoCA po
 
 To use the real cosmic muon energy and angular distribution, one needs to use either **CRY** or **CORSIKA** library.
    Currently the code is configured to use **CRY**, and can be compiled and linked with **CRY** library by switching **-DCRY=ON** with cmake  
-   [Prerequisites : Needs the preinstalled CRY library.]  
-
+   
    
 
 
