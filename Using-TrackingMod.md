@@ -54,7 +54,7 @@ the first columns are X, Y and Z of **PoCA**, and the fourth columns represent t
 This command will plot the full geometry setup along with the calculated PoCA points.
 
 **9) Plots** : To see some interesting plots _(which make sense only with CRY enabled)_ run following command  
-`. PlotDistribution.sh`
+     `. PlotDistribution.sh`
 
 
 ***
