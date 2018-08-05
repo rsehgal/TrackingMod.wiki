@@ -61,4 +61,4 @@ To use the real cosmic muon energy and angular distribution, one needs to use ei
 
 
 
->   [NOTE : DO NOT EDIT testNew.mac and cmd.file manually]
+>   [NOTE : DO NOT EDIT testNew.mac and cry.mac manually]
