@@ -31,8 +31,8 @@
    else for uniform random angular distribution use following  
    `./mainNew testNew.mac`  
    (by using **testNew.mac** Geant4 will do the simulation using uniform random distribution for muon direction
-    and will fire **monoenergetic muons of 1 Gev**. This value can be change by editing the **testNew.mac** file 
-   and by using cry.mac, geant4 will take muon's angular and energy distribution from CRY)  
+    and will fire **monoenergetic muons of 1 Gev**. This value can be change by editing the **testNew.mac** file.  
+   By using **cry.mac**, Geant4 will take muon's angular and energy distribution from **CRY**)  
 7) Output : The Simulation code will produce various type of ouput file as below  
    **(a) DataFile : 1234.root** , this file corresponds to actual data file produced by experiment.  
    **(b) Hits.txt** : This file contains the exact hit points from simulations, and each row is having 3 columns 
