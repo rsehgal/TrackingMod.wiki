@@ -48,7 +48,7 @@
    **(e) PocaFromExactHit.txt** : This file basically contain the **Point of Closest approach (PoCA)** calculated using incoming and outgoing tracks, and will give first level of reconstruction. This contains four columns,
 the first columns are X, Y and Z of **PoCA**, and the fourth columns represent the **scattering** for the particular event  
    **(f) PocaFromFittedHit.txt** : Its same as above file, but the PoCA is calculated using the fitted hit points. So the effect of fitting and exact hits may be clearly seen by plotting the point from _**PocaFromExactHit.txt**_ and _**PocaFromFittedHit.txt**_ in some 3D plotting using.(see point number 8 below)  
-     **(g) StatsFromEventAction.txt** : This file contains 7 columns, column 1-3 contains incomingAngle, outgoingAngle, and their difference (outgoingAngle - incomingAngle), column 4-6 contains fittedIncomingAngle, fittedOutgoingAngle and their difference (fittedOutgoingAngle - fittedIncomingAngle), column 7 contains the muon energy  
+     **(g) StatsFromEventAction.txt** : This file contains 7 columns, column 1-3 contains incomingAngle, outgoingAngle, and their difference (outgoingAngle - incomingAngle), column 4-6 contains fittedIncomingAngle, fittedOutgoingAngle and their difference (fittedOutgoingAngle - fittedIncomingAngle), column 7 contains the muon energy. This file will be used by GeneratorStats.cpp (PlotDistribution.sh) to show the plots.  
 
 **8) Visualization** : The visualization can be done by using the **PlotPoca.sh** script and specifying the file that one want to visualize. Example as below  
 `. PlotPoca.sh PocaFromExactHit.txt`  
