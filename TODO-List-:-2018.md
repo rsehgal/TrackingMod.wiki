@@ -2,6 +2,7 @@
 1) Its is observed that if we do **uniform random sampling** on the pixel of interest, then after **filtering** we are not getting some interesting results.  
 Now the next target would be to do sampling from **Gaussian distribution** with mean at the center of pixel and sigma of may be **half the stripwidth**,  and then see the result. This should be done on **priority basis**, and whatever is the results, they must be commented here. with reconstructed image (if possible)  
 
+
 ## Study to do
 **1) Effect of vertical Gap between the detectors on the reconstruction :** It seems that vertical gap between the detectors plays a very crucial role, and may be having a considerable effect on reconstruction. This study needs to be done.  
 
