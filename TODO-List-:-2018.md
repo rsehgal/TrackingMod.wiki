@@ -2,7 +2,7 @@
 1) Its is observed that if we do **uniform random sampling** on the pixel of interest, then after **filtering** we are not getting some interesting results.  
 Now the next target would be to do sampling from **Gaussian distribution** with mean at the center of pixel and sigma of may be **half the stripwidth**,  and then see the result. This should be done on **priority basis**, and whatever is the results, they must be commented here. with reconstructed image (if possible)  
 
-2) It will interesting to see the hit point pattern of individual pixel.  
+2) It will interesting to see the hit point pattern (in X and Y direction) of individual pixel.  
 
 3) Integrate **CORSIKA** with the code and compare the results of **CRY** with **CORSIKA**.
 
