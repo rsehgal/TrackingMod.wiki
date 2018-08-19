@@ -1,0 +1,1 @@
+https://towardsdatascience.com/tensorflow-for-absolute-beginners-28c1544fb0d6
