@@ -1,1 +1,4 @@
-https://towardsdatascience.com/tensorflow-for-absolute-beginners-28c1544fb0d6
+https://towardsdatascience.com/tensorflow-for-absolute-beginners-28c1544fb0d6  
+
+https://medium.com/@amina.alsherif/5-minutes-of-machine-learning-loss-line-fitting-and-model-performance-day-3-a282b6923f44  
+
