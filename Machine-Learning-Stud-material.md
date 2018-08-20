@@ -8,5 +8,7 @@ Try to understand GRADIENT DESCENT
 https://medium.com/@amina.alsherif/5-minutes-of-machine-learning-make-your-model-more-accurate-day-4-8e4770faa254  
 
 
+https://dbaumgartel.wordpress.com/2014/03/14/machine-learning-examples-scikit-learn-versus-tmva-cern-root/  
+
 
 
