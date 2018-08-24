@@ -6,7 +6,7 @@ Now the next target would be to do sampling from **Gaussian distribution** with 
 
 3) Integrate **CORSIKA** with the code and compare the results of **CRY** with **CORSIKA**.  
 
-4) [Iterative PoCA](http://home.iitk.ac.in/~shikhap/saurabh.pdf) (Can be done quick), but need proper validation
+4) [Iterative PoCA](http://home.iitk.ac.in/~shikhap/saurabh.pdf) (Can be done quickly), but needs proper validation
 
 
 ## Study to do
