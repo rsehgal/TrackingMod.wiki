@@ -4,7 +4,10 @@ Now the next target would be to do sampling from **Gaussian distribution** with 
 
 2) It will interesting to see the hit point pattern (in X and Y direction) of individual pixel. The set of histograms of all the Pixels should be written to a single ROOT file named Pixel.root .    
 
-3) Integrate **CORSIKA** with the code and compare the results of **CRY** with **CORSIKA**.
+3) Integrate **CORSIKA** with the code and compare the results of **CRY** with **CORSIKA**.  
+
+4) [Iterative PoCA](http://home.iitk.ac.in/~shikhap/saurabh.pdf) (Can be done quick), but need proper validation
+
 
 ## Study to do
 **1) Effect of vertical Gap between the detectors on the reconstruction :** It seems that vertical gap between the detectors plays a very crucial role, and may be having a considerable effect on reconstruction. This study needs to be done.  
