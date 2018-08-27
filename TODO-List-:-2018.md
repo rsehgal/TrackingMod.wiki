@@ -10,7 +10,12 @@ Now the next target would be to do sampling from **Gaussian distribution** with 
 (Implementation exist in ImageReconstrucion class, needs a very thorough validation)  
 
 5) Making code independent of detector dimension : This allows us to play with detector of different dimension and with the strips of different dimension. So instead of doing hardcoding of detector dimension (wherever used)
-get the dimension (detector size and strip size) from object of Detector returned by DetectorMapping.  
+get the dimension (detector size and strip size) from object of Detector returned by DetectorMapping. 
+
+6) Study and implementation of the detector Acceptance  
+
+7) [Very nice and useful link](http://www.physics.mcgill.ca/~francois/projects/spark/Reports/201209_blanchard_spark.pdf)  
+
 
 
 ## Study to do
