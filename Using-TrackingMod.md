@@ -24,7 +24,8 @@
    (c) Details of Top and Bottom Scintillator Planes used for triggering by taking the two fold coincidence.  
    (d) Details of various RPCs in the hodoscope.  
    [Warning : Do not Change the structure of this file, because **DetectorMapping** understands only this 
-              structure.]  
+              structure.  
+   NOTE :  Make Sure that there are **NO OVERLAPS**,otherwise the simulation will be unpredictive and it may go to infinite loop]  
 6) To run the simulation, run **mainNew** executable by providing macro file as command line argument    
    if compiled with CRY then use  
    `./main cry.mac`  
