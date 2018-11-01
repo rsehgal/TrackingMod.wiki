@@ -1,1 +1,1 @@
-https://arxiv.org/pdf/0812.1007.pdf
+https://arxiv.org/pdf/0812.1007.pdf (Poca Accuracy Ratio)
