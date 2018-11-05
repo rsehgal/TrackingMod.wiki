@@ -15,9 +15,11 @@
 
 4) Once the above command succeed without error then run following command to compile  
    **if using CRY then**   
-       ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper testDistribution`       
+       ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper testDistribution`     
+   
+  
      [NOTE : To see the muon angular distribution you have to provided the file name and number of events(which by default set to 1000)  
-      ./testDistribution setup.file 10000 ]  
+      _**./testDistribution setup.file 10000**_ ]  
    **else**    
        ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper`     
    
