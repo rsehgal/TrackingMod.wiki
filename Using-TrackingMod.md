@@ -15,7 +15,7 @@
 
 4) Once the above command succeed without error then run following command to compile  
    if using CRY then  
-   ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper`       
+   ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper testDistribution`       
    else   
    ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper`     
   
