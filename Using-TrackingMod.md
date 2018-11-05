@@ -20,6 +20,8 @@
   
      [NOTE : To see the muon angular distribution you have to provided the file name and number of events(which by default set to 1000)  
       _**./testDistribution setup.file 10000**_ ]  
+  
+
    **else**    
        ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper`     
    
