@@ -14,7 +14,10 @@
 `   cmake ../ -DGEANT4=ON -DEVE=ON -DSTORE=ON -DCRY=ON -DCRY_BUILT_IN=OFF`  
 
 4) Once the above command succeed without error then run following command to compile  
-   ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper`  
+   if using CRY then
+   ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper`       
+   else   
+   ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper`     
   
 5) Configuration file :  the default configuration file name is **testMapping.txt** ,
    whatever modification you wanted to do, needs to be done here only.  
