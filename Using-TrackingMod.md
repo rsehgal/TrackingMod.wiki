@@ -38,7 +38,7 @@
    NOTE :  Make Sure that there are **NO OVERLAPS**,otherwise the simulation will be unpredictive and it may go to infinite loop]  
 6) To run the simulation, run **mainNew** executable by providing macro file as command line argument    
    if compiled with CRY then use  
-   `./main cry.mac`  
+   `./mainNew cry.mac`  
    else for uniform random angular distribution use following  
    `./mainNew testNew.mac`  
    (by using **testNew.mac** Geant4 will do the simulation using uniform random distribution for muon direction
