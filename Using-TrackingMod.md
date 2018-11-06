@@ -15,7 +15,7 @@
 
 4) Once the above command succeed without error then run following command to compile  
    **if using CRY then**   
-       ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper testDistribution`     
+       ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper testDistribution TestROC`     
    
   
      [**NOTE :** To see the muon angular distribution you have to provided the file name and number of events (which by default set to 1000)  
@@ -23,7 +23,7 @@
   
 
    **else**    
-       ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper`     
+       ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper TestROC`     
    
   
 5) Configuration file :  the default configuration file name is **testMapping.txt** ,
