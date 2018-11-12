@@ -68,6 +68,8 @@ This command will plot the full geometry setup along with the calculated PoCA po
 **9) Plots** : To see some interesting plots _(which make sense only with CRY enabled)_ run following command  
      `. PlotDistribution.sh`
 
+**10)** To generate some more output file like filteredPocaPoint and filteredVoxel use the following command  
+    `./OfflineRunEventHelper Exact`
 
 ***
 
