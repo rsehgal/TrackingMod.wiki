@@ -11,4 +11,4 @@ Firework geometry viewer
 https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookFireworksGeometry  
 
 Getting CMSSHOW  
-wget http://cmsshow.web.cern.ch/cmsshow/cmsShow-7.3.linux.tar.gz
+wget http://cmsshow.web.cern.ch/cmsshow/cmsShow-10.0.linux.tar.gz  
