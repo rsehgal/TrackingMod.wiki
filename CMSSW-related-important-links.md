@@ -8,4 +8,7 @@ Skeleton Code Generator
 https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideSkeletonCodeGenerator  
 
 Firework geometry viewer  
-https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookFireworksGeometry
+https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookFireworksGeometry  
+
+Getting CMSSHOW  
+wget http://cmsshow.web.cern.ch/cmsshow/cmsShow-7.3.linux.tar.gz
