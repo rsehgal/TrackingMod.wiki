@@ -16,5 +16,8 @@ wget http://cmsshow.web.cern.ch/cmsshow/cmsShow-10.0.linux.tar.gz
 Twiki for Geometry Description  
 https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideDetectorDescription   
 
+**Migration from DD to DD4Hep**  
+https://twiki.cern.ch/twiki/bin/view/CMSPublic/DDtoDD4HepMigration
+
 Twiki for Magnetic Field    
 https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideMagneticField
