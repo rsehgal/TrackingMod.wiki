@@ -14,4 +14,7 @@ Getting CMSSHOW
 wget http://cmsshow.web.cern.ch/cmsshow/cmsShow-10.0.linux.tar.gz  
 
 Twiki for Geometry Description  
-https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideDetectorDescription
+https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideDetectorDescription   
+
+Twiki for Magnetic Field    
+https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideMagneticField
