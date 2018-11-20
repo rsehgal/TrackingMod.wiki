@@ -20,4 +20,9 @@ https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideDetectorDescription
 **https://twiki.cern.ch/twiki/bin/view/CMSPublic/DDtoDD4HepMigration**  
 
 Twiki for Magnetic Field    
-https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideMagneticField
+https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideMagneticField  
+
+Adding my own executable in cmssw  
+https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideBuildFile#BuildFileFlagsTestRunnerArg  
+
+
