@@ -16,6 +16,10 @@ get the dimension (detector size and strip size) from object of Detector returne
 
 7) [Very nice and useful link](http://www.physics.mcgill.ca/~francois/projects/spark/Reports/201209_blanchard_spark.pdf)  
 
+8) Gaussian Mixture Model can be used to do unsupervised learning and to identify the clusters.  
+   https://scikit-learn.org/stable/modules/mixture.html#gaussian-mixture  
+
+
 
 
 ## Study to do
