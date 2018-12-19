@@ -12,6 +12,9 @@ Discrimination of high-Z materials in concrete-filled containers using muon scat
 http://iopscience.iop.org/article/10.1088/1748-0221/11/07/P07020/pdf  
 
 Literature related document  
-https://pdfs.semanticscholar.org/e0e3/0ad5bc5d32c1364ec90dad7c82b1b01d49f7.pdf
+https://pdfs.semanticscholar.org/e0e3/0ad5bc5d32c1364ec90dad7c82b1b01d49f7.pdf  
+
+Nice Presentation  
+https://indico.cern.ch/event/466934/contributions/2524834/attachments/1490162/2316412/progress_in_muon_tomography_EPS-2017.pdf
 
 
