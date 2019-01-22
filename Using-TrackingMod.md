@@ -13,7 +13,7 @@
     **OR** if you had already installed CRY then use following command  
 `   cmake ../ -DGEANT4=ON -DEVE=ON -DSTORE=ON -DCRY=ON -DCRY_BUILT_IN=OFF`  
 
-    To enable filteration based on **UnscatteredTracks** switch ON the following flag  
+    To enable filteration based on **UnscatteredTracks** switch ON the following flag when giving cmake command   
    `-DUSE_UNSCATTERED_TRACKS=ON`
    
 
