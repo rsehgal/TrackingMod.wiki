@@ -13,6 +13,10 @@
     **OR** if you had already installed CRY then use following command  
 `   cmake ../ -DGEANT4=ON -DEVE=ON -DSTORE=ON -DCRY=ON -DCRY_BUILT_IN=OFF`  
 
+    To enable filteration based on **UnscatteredTracks** switch ON the following flag  
+   `-DUSE_UNSCATTERED_TRACKS=ON`
+   
+
 4) Once the above command succeed without error then run following command to compile  
    **if using CRY then**   
        ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper testDistribution TestROC PlotAngularDeviation`     
