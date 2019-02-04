@@ -17,7 +17,7 @@
     To enable filteration based on **UnscatteredTracks** switch ON the following flag when giving cmake command   
    `-DUSE_UNSCATTERED_TRACKS=ON`  
     To enable Threshold selection based on **Two Sigma** switch ON the following flag   
-    `**-DTWO_SIGMA_THRESHOLD=ON**`  
+    `-DTWO_SIGMA_THRESHOLD=ON`  
     Once this flag is on automatic thresholding based on Two Sigma interval will be applied, so no need to manually  set the threshold value from 1D histogram. 
    
 
