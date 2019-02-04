@@ -13,20 +13,12 @@
     **OR** if you had already installed CRY then use following command  
 `   cmake ../ -DGEANT4=ON -DEVE=ON -DSTORE=ON -DCRY=ON -DCRY_BUILT_IN=OFF`  
 
-
-***
-
-
     **(OPTIONAL)**  
     To enable filteration based on **UnscatteredTracks** switch ON the following flag when giving cmake command   
    `-DUSE_UNSCATTERED_TRACKS=ON`  
     To enable Threshold selection based on **Two Sigma** switch ON the following flag   
     `-DTWO_SIGMA_THRESHOLD=ON`  
     Once this flag is ON, automatic thresholding based on Two Sigma interval will be applied, so no need to manually  set the threshold value from 1D histogram. 
-
-
-***
- 
 
 4) Once the above command succeed without error then run following command to compile  
    **if using CRY then**   
