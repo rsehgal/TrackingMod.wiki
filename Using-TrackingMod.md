@@ -18,7 +18,7 @@
    `-DUSE_UNSCATTERED_TRACKS=ON`  
     To enable Threshold selection based on **Two Sigma** switch ON the following flag   
     `-DTWO_SIGMA_THRESHOLD=ON`  
-    Once this flag is on automatic thresholding based on Two Sigma interval will be applied, so no need to manually  set the threshold value from 1D histogram. 
+    Once this flag is ON, automatic thresholding based on Two Sigma interval will be applied, so no need to manually  set the threshold value from 1D histogram. 
    
 
 4) Once the above command succeed without error then run following command to compile  
