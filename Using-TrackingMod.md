@@ -15,7 +15,7 @@
 
     By default the analysis will PAR. If one want TPR analysis then  
     `-DTPR_ANALYSIS=ON`  
-    needs to be switched ON. At a time either only PAR or only TPR analysis can be done.  
+    needs to be switched ON. **At a time either only PAR or only TPR analysis can be done.**  
 
     **(OPTIONAL)**  
     To enable filteration based on **UnscatteredTracks** switch ON the following flag when giving cmake command   
