@@ -15,7 +15,7 @@
 
     By default the analysis will PAR. If one want TPR analysis then  
     `-DTPR_ANALYSIS=ON`  
-    needs to be switched ON. 
+    needs to be switched ON.   
    _**At a time either only PAR or only TPR analysis can be done.**_  
 
     **(OPTIONAL)**  
