@@ -13,6 +13,10 @@
     **OR** if you had already installed CRY then use following command  
 `   cmake ../ -DGEANT4=ON -DEVE=ON -DSTORE=ON -DCRY=ON -DCRY_BUILT_IN=OFF`  
 
+    By default the analysis will PAR. If one want TPR analysis then  
+    `-DTPR_ANALYSIS=ON`  
+    needs to be switched ON. At a time either only PAR or only TPR analysis can be done.  
+
     **(OPTIONAL)**  
     To enable filteration based on **UnscatteredTracks** switch ON the following flag when giving cmake command   
    `-DUSE_UNSCATTERED_TRACKS=ON`  
