@@ -27,7 +27,7 @@ https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideBuildFile#BuildFileFlagsTe
 
 A lot of good stuff, May be useful for beginners like me  
 http://zitogiuseppe.com/oldf/guide.html  
+CMS WorkBook  
+https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookComputingConcepts  
 
 http://home.fnal.gov/~duong/Miscellaneous/cms_instructions.html  
-
-https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookComputingConcepts
