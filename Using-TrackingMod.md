@@ -27,7 +27,7 @@
 
 4) Once the above command succeed without error then run following command to compile  
    **if using CRY then**   
-       ` make -j4 mainNew ProcessDataFile Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper testDistribution TestROC PlotAngularDeviation`     
+       ` make -j4 mainNew Reconstruct GeneratorStats DeviationFromFittedPt TestFit OfflineRunEventHelper testDistribution PlotAngularDeviation`     
    
   
      [**NOTE :** To see the muon angular distribution you have to provided the file name and number of events (which by default set to 1000)  
