@@ -24,10 +24,10 @@
     To enable Threshold selection based on **Two Sigma** switch ON the following flag   
     `-DTWO_SIGMA_THRESHOLD=ON`  
     Once this flag is ON, automatic thresholding based on Two Sigma interval will be applied, so no need to manually  set the threshold value from 1D histogram. 
-
+===========================
   The above flags generates reconstruction events, ie. events detected by all the detectors.  
   A cmake flag **USE_TRIGGER** is added that allows to generate triggering events ie. those events which are detected by Top and Bottom scintillator plane. This will take simulation close to experimental setup, and allow to do acceptance study of the setup. To use triggering events use -DUSE_TRIGGER=ON in cmake command. 
-  
+  ===========================
 
 4) Once the above command succeed without error then run following command to compile  
    **if using CRY then**   
