@@ -8,7 +8,7 @@
 `   cmake ../ -DGEANT4=ON -DEVE=ON -DSTORE=ON -DUSE_RND=ON `  
   
     **OR** to use CRY ported with code use the following command  
-`   cmake ../ -DGEANT4=ON -DEVE=ON -DSTORE=ON -DCRY=ON`  
+`   cmake ../ -DGEANT4=ON -DEVE=ON -DSTORE=ON -DCRY=ON -DTWO_SIGMA_THRESHOLD=ON`  
 
     **OR** if you had already installed CRY then use following command  
 `   cmake ../ -DGEANT4=ON -DEVE=ON -DSTORE=ON -DCRY=ON -DCRY_BUILT_IN=OFF`  
